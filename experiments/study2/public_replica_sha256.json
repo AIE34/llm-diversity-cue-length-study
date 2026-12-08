@@ -1,0 +1,8 @@
+{
+  "frozen_manifest_sha256": "180b5bba3cf33c9defb56394972732e182a7dbb8d9fec45273403d952c69861b",
+  "sanitized_sources": {
+    "freeze_study2.py": "09d9c8692ae8d4c8a7f7a3ff5d303735babe07a1e2fa6bb9815dfdf271bb0b71",
+    "providers.py": "cf1bcd50505647d80d592891caf2ad35f20c1a9d87e9c4e4c2bb8d578ad5fdac",
+    "tests/test_study2.py": "29a25eed76e5b3f791926db68bd1cec6deae246e97e6db2d20066cd7b8701557"
+  }
+}
