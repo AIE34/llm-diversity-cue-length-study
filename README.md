@@ -7,10 +7,11 @@ Replication materials for Chenyan Zhang ([ORCID 0009-0006-4837-2817](https://orc
 ## What is in this GitHub snapshot?
 
 - [Study 2 implementation](experiments/study2/): deterministic task definitions, exact enumeration, parsing and scoring, cue and arm definitions, model configuration, and provider transport without author-local credential paths.
-- [Protocol guide](experiments/study2/PROTOCOL.md), [frozen task bank](experiments/study2/frozen_task_bank.csv), [selected frozen contrasts](experiments/study2/study2_results_excerpt.json), and [checksums for complete frozen artifacts](FROZEN-ARTIFACTS.sha256).
-- [Figure style guide](figures/study2/style_spec.md) and [archived figure provenance index](figures/study2/final/MANIFEST.md). These describe the archived electronic-artwork snapshot, not subsequent manuscript layout revisions.
+- [Protocol guide](experiments/study2/PROTOCOL.md), [frozen task bank](experiments/study2/frozen_task_bank.csv), [selected Study 2 contrasts](experiments/study2/study2_results_excerpt.json), [Study 1 pilot excerpt](experiments/cue_study/pilot_complete/pilot_30_excerpt.json), and [checksums for complete frozen artifacts](FROZEN-ARTIFACTS.sha256).
+- [Freeze verifier source](experiments/study2/freeze_study2.py) and [archive provenance record](experiments/study2/public_replica_sha256.json). The full verifier requires the complete archive and its additional source and data dependencies; only the task-bank verifier below is directly executable from this checkout.
+- [Figure style guide](figures/study2/style_spec.md) and [archived figure provenance index](figures/study2/final/MANIFEST.md). These describe the archived artwork snapshot, not later manuscript layout revisions.
 
-This GitHub snapshot is not the complete offline package. Contact the author for the complete audited replication ZIP containing full P2/P3 analyses and tests, the frozen `summary.json` files and item-level CSVs, exploratory P6 analysis and summaries, the Study 1 pilot summary needed for Fig. S2, and the full SVG, Python, and MATLAB figure sources. The raw P2 (19.5 MB) and P3 (168.5 MB) API-response ledgers are not in GitHub or in that ZIP; they are maintained separately by the author. The OSF link is for the preregistration and frozen configuration, not a direct download for these datasets.
+This GitHub snapshot is not the complete offline package. Contact the author for the complete audited replication ZIP containing full P2/P3 analyses and tests, the frozen `summary.json` files and item-level CSVs, exploratory P6 analysis and summaries, the full Study 1 pilot data used in Fig. S2, and the full SVG, Python and MATLAB figure sources. The raw P2 (19.5 MB) and P3 (168.5 MB) API-response ledgers are not in GitHub or in that ZIP; they are maintained separately by the author. The OSF link is for the preregistration and frozen configuration, not a direct download for these datasets.
 
 ## Reproduce the GitHub task bank
 
