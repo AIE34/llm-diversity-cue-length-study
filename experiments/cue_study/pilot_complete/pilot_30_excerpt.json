@@ -1,0 +1,17 @@
+{
+  "source": "experiments/cue_study/pilot_complete/pilot_30_results.json",
+  "source_sha256": "ae4b7a28fb391dcc76212eb26b8ef087a177c20a5f7b02b11ddb442a5a37266a",
+  "scope": "Selected frozen Study 1 pilot values for quick reference; not a replacement for the full Fig. S2 input.",
+  "model": "qwen3.8-flash",
+  "coverage": {"items_complete": 30, "items_planned": 30, "slots_planned": 1500, "slots_returned": 1500},
+  "columns": ["condition", "U_valid_mean", "U_valid_ci95_low", "U_valid_ci95_high", "valid_rate_among_model_returns"],
+  "by_condition": [
+    ["CI", 2.3, 1.9, 2.7, 0.85],
+    ["CR", 2.3, 1.8333333333333333, 2.7666666666666666, 0.8666666666666667],
+    ["N", 1.5333333333333334, 1.2333333333333334, 1.8666666666666667, 0.8566666666666667],
+    ["SI", 2.1, 1.6666666666666667, 2.533333333333333, 0.8466666666666667],
+    ["SR", 2.433333333333333, 1.9666666666666666, 2.933333333333333, 0.88]
+  ],
+  "paired_CR_minus_N": {"mean": 0.7666666666666667, "ci95": [0.3, 1.2333333333333334]},
+  "primary_interaction": {"formula": "(U_CR - U_CI) - (U_SR - U_SI)", "mean": -0.3333333333333333, "ci95": [-0.7666666666666667, 0.1]}
+}
