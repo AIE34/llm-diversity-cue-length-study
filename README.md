@@ -4,7 +4,7 @@ Replication materials for Chenyan Zhang ([ORCID 0009-0006-4837-2817](https://orc
 
 [OSF preregistration (protocol v2.2 and frozen configuration)](https://osf.io/j5bh7/). Access to the registration may be subject to its embargo. Tier A is the preregistered confirmatory panel; Tier B is a separate boundary panel, not a second confirmatory test. The supplementary analyses are exploratory.
 
-A Zenodo preprint record has been prepared as a draft, with a reserved DOI: [10.5281/zenodo.25290770](https://doi.org/10.5281/zenodo.25290770). **The record is not yet published, so the DOI is not registered/resolvable and the preprint files are not publicly available from Zenodo.** This is not a public preprint citation until the record is published.
+The Zenodo preprint is publicly released as version 1.0 on 16 December 2026: [10.5281/zenodo.25290770](https://doi.org/10.5281/zenodo.25290770). Download the [Zenodo record](https://zenodo.org/records/25290770), which includes `main_preprint.pdf`, `supplementary.pdf`, and `latex_source_main_flat.zip`. The preprint is available under the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 
 ## What is in this GitHub snapshot?
 
@@ -37,9 +37,14 @@ matlab -batch "addpath('figures/study2'); render_study2_figures('experiments/stu
 
 The freeze check verifies available frozen outputs, task counts and protocol settings; it does not verify bytes of a missing raw ledger. These offline commands make no paid provider calls. The scripts render Figs. 2–7 and S1–S2 in PDF, SVG and PNG (MATLAB R2026a was used for the archived masters). Export Fig. 1 separately from its hand-authored SVG to vector PDF. Fonts and PDF metadata can differ by environment.
 
-## Build the manuscript (when released)
+## Build the manuscript
 
-Manuscript sources and PDFs are not included. With the finalized LaTeX sources and `refs.bib`, put the nine figure PDFs in `manuscript/study2_paper/figures/`. From `manuscript/study2_paper/`, run `latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex` and `latexmk -pdf -interaction=nonstopmode -halt-on-error supplementary.tex` with pdfLaTeX and BibTeX installed.
+The main manuscript source is distributed in the flat archive `latex_source_main_flat.zip`; its references are included inline, so no separate bibliography file is needed. After extracting the ZIP, run the following commands from the extracted directory:
+
+```sh
+pdflatex main.tex
+pdflatex main.tex
+```
 
 ## License
 
