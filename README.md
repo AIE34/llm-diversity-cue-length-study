@@ -4,6 +4,8 @@ Replication materials for Chenyan Zhang ([ORCID 0009-0006-4837-2817](https://orc
 
 [OSF preregistration (protocol v2.2 and frozen configuration)](https://osf.io/j5bh7/). Access to the registration may be subject to its embargo. Tier A is the preregistered confirmatory panel; Tier B is a separate boundary panel, not a second confirmatory test. The supplementary analyses are exploratory.
 
+A Zenodo preprint record has been prepared as a draft, with a reserved DOI: [10.5281/zenodo.25290770](https://doi.org/10.5281/zenodo.25290770). **The record is not yet published, so the DOI is not registered/resolvable and the preprint files are not publicly available from Zenodo.** This is not a public preprint citation until the record is published.
+
 ## What is in this GitHub snapshot?
 
 - [Study 2 implementation](experiments/study2/): deterministic task definitions, exact enumeration, parsing and scoring, cue and arm definitions, model configuration, and provider transport without author-local credential paths.
@@ -11,7 +13,7 @@ Replication materials for Chenyan Zhang ([ORCID 0009-0006-4837-2817](https://orc
 - [Freeze verifier source](experiments/study2/freeze_study2.py) and [archive provenance record](experiments/study2/public_replica_sha256.json). The full verifier requires the complete archive and its additional source and data dependencies; only the task-bank verifier below is directly executable from this checkout.
 - [Figure style guide](figures/study2/style_spec.md) and [archived figure provenance index](figures/study2/final/MANIFEST.md). These describe the archived artwork snapshot, not later manuscript layout revisions.
 
-This GitHub snapshot is not the complete offline package. Contact the author for the complete audited replication ZIP containing full P2/P3 analyses and tests, the frozen `summary.json` files and item-level CSVs, exploratory P6 analysis and summaries, the full Study 1 pilot data used in Fig. S2, and the full SVG, Python and MATLAB figure sources. The raw P2 (19.5 MB) and P3 (168.5 MB) API-response ledgers are not in GitHub or in that ZIP; they are maintained separately by the author. The OSF link is for the preregistration and frozen configuration, not a direct download for these datasets.
+The published [supplementary information and reproduction materials release](https://github.com/AIE34/llm-diversity-cue-length-study/releases/tag/supplementary-v1) contains the supplementary PDF and audited replication ZIP. This GitHub snapshot is not the complete offline package. The full audited replication ZIP contains full P2/P3 analyses and tests, the frozen `summary.json` files and item-level CSVs, exploratory P6 analysis and summaries, the full Study 1 pilot data used in Fig. S2, and the full SVG, Python and MATLAB figure sources. The raw P2 (19.5 MB) and P3 (168.5 MB) API-response ledgers are not in GitHub or in that ZIP; they are maintained separately by the author. The OSF link is for the preregistration and frozen configuration, not a direct download for these datasets.
 
 ## Reproduce the GitHub task bank
 
